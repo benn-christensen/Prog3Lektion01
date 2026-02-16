@@ -4,7 +4,7 @@
 
 Arbejde videre med dit binære søgetræ fra sidste lektion.
 
-Implementer følgende metoder:
+Implementer følgende metoder: 
 
 ```java
 E removeMin(); // Fjerner det mindste element i træet og returnerer 
